@@ -1,0 +1,21 @@
+{
+    "name": "inkwell/inkwell",
+    "description": "PDF printing microservice — generates PDFs from Twig templates via wkhtmltopdf",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "slim/slim": "^4.12",
+        "slim/psr7": "^1.6",
+        "twig/twig": "^3.8",
+        "knplabs/knp-snappy": "^1.4",
+        "ramsey/uuid": "^4.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
